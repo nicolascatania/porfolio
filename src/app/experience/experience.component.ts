@@ -37,6 +37,12 @@ export class ExperienceComponent {
     'JUnit 5',
     'Mockito',
     'Cypress',
+    'Claude',
+    'Codex',
+    'Orca',
+    'Spec-Driven Development',
+    'SDD',
+    'AI-first',
   ];
 
   experiences: Experience[] = [
@@ -47,7 +53,7 @@ export class ExperienceComponent {
       yearIn: 'experience.netOne.yearIn',
       yearOut: 'experience.netOne.yearOut',
       description: 'experience.netOne.description',
-      stack: ['Java 21', 'Spring Boot', 'Angular', 'MySQL', 'JWT', 'OpenAPI', 'JUnit 5', 'Mockito'],
+      stack: ['Java 21', 'Spring Boot', 'Angular', 'MySQL', 'JWT', 'OpenAPI', 'JUnit 5', 'Mockito', 'Claude Code', 'Codex', 'SDD'],
       current: true,
     },
   ];
