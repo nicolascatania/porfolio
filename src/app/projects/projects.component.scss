@@ -171,6 +171,54 @@
   background-color: rgb(var(--accent) / 0.08);
 }
 
+.repo-link--disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  border-style: dashed;
+}
+
+.repo-link--disabled:hover {
+  color: rgb(var(--ink));
+  border-color: rgb(var(--hairline));
+  background-color: transparent;
+}
+
+.maintenance-pill {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 9999px;
+  border: 1px solid rgb(245 158 11 / 0.45);
+  background-color: rgb(245 158 11 / 0.12);
+  color: #b45309;
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+}
+
+:host-context(.dark) .maintenance-pill {
+  color: #fbbf24;
+}
+
+.maintenance-dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 9999px;
+  background-color: currentColor;
+  animation: maintenance-pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes maintenance-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.35; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .maintenance-dot { animation: none; }
+}
+
 .repo-arrow {
   transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }

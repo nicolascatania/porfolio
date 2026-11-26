@@ -138,7 +138,24 @@
                 </svg>
               </a>
 
-              @if (project.demoLink) {
+              @if (project.demoLink && project.demoMaintenance) {
+                <span
+                  class="repo-link repo-link--disabled"
+                  role="link"
+                  aria-disabled="true"
+                  [attr.title]="'projectsInfo.maintenanceNote' | translate"
+                  [attr.aria-label]="('projectsInfo.liveDemo' | translate) + ' — ' + ('projectsInfo.maintenanceNote' | translate)"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="h-4 w-4 shrink-0" aria-hidden="true">
+                    <path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6v6M20 4l-9 9" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  {{ 'projectsInfo.liveDemo' | translate }}
+                </span>
+                <span class="maintenance-pill" aria-hidden="true">
+                  <span class="maintenance-dot"></span>
+                  {{ 'projectsInfo.maintenance' | translate }}
+                </span>
+              } @else if (project.demoLink) {
                 <a
                   [href]="project.demoLink"
                   class="repo-link"

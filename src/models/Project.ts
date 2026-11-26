@@ -10,6 +10,11 @@ export interface Project {
     importance: number;
     githubLink: string;
     demoLink?: string;
+    /**
+     * Demo temporarily offline. Keeps `demoLink` in data so reactivating is
+     * just removing this flag; the template renders a disabled button + pill.
+     */
+    demoMaintenance?: boolean;
     imageSrcs: string[];
     /**
      * Small focused experiments built to learn one thing. Rendered in a

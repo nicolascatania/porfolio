@@ -82,6 +82,7 @@ export class ProjectsComponent {
       importance: 9,
       githubLink: 'https://github.com/nicolascatania/BugdetKingg',
       demoLink: 'https://nicolascatania.github.io/BugdetKingg',
+      demoMaintenance: true,
       imageSrcs: [
         'assets/images/bugdetKing/d_home.webp',
         'assets/images/bugdetKing/d_dashboard.webp',

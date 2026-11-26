@@ -128,6 +128,8 @@
     "overlayImageAlt": "captura del proyecto",
     "vc": "Ver código",
     "liveDemo": "Ver app en vivo",
+    "maintenance": "En mantenimiento · vuelve pronto",
+    "maintenanceNote": "La demo está en mantenimiento. Pronto la voy a estar reactivando.",
     "viewGallery": "Ver galería",
     "viewImage": "Ver imagen",
     "galleryDialog": "Galería de imágenes del proyecto",
