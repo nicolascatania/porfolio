@@ -21,5 +21,6 @@ export class AboutMeComponent {
     { labelKey: 'about.facts.languagesLabel', valueKey: 'about.facts.languages' },
     { labelKey: 'about.facts.focusLabel', valueKey: 'about.facts.focus' },
     { labelKey: 'about.facts.currentlyLabel', valueKey: 'about.facts.currently' },
+    { labelKey: 'about.facts.learningLabel', valueKey: 'about.facts.learning' },
   ];
 }

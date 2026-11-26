@@ -71,7 +71,9 @@
       "focusLabel": "Enfoque",
       "focus": "Java · Spring Boot · APIs REST",
       "currentlyLabel": "Actualmente",
-      "currently": "Full Stack Developer en NetOne"
+      "currently": "Full Stack Developer en NetOne",
+      "learningLabel": "Aprendiendo",
+      "learning": "Microservicios"
     }
   },
   "contactInfo": {
@@ -160,7 +162,7 @@
     },
     "project5": {
       "name": "Acortador de URLs",
-      "desc": "Acortador de URLs basado en microservicios con arquitectura hexagonal. Usa RabbitMQ para manejar mensajes y la transmisión de eventos entre microservicios, y envía correos de forma asíncrona al registrar usuarios. Incluye logging y Testcontainers para pruebas de integración. Utiliza k6 para pruebas de stress. En desarrollo.",
+      "desc": "Proyecto de aprendizaje: acortador de URLs basado en microservicios con arquitectura hexagonal. Usa RabbitMQ para manejar mensajes y la transmisión de eventos entre microservicios, y envía correos de forma asíncrona al registrar usuarios. Incluye logging y Testcontainers para pruebas de integración. Utiliza k6 para pruebas de stress. En desarrollo.",
       "releaseYear": "2026"
     },
     "project6": {

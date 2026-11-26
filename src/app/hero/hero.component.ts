@@ -27,11 +27,10 @@ export class HeroComponent implements OnInit, OnDestroy {
   /** Tech tokens are proper nouns — identical in both locales, so no i18n. */
   readonly stackTokens = [
     'Spring Boot',
+    'Java 21',
     'REST APIs',
-    'PostgreSQL',
-    'RabbitMQ',
-    'Microservices',
-    'Docker',
+    'Angular',
+    'MySQL',
   ];
 
   readonly typed = signal<string>(this.stackTokens[0]);

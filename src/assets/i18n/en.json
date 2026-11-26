@@ -71,7 +71,9 @@
       "focusLabel": "Focus",
       "focus": "Java · Spring Boot · REST APIs",
       "currentlyLabel": "Currently",
-      "currently": "Full Stack Developer at NetOne"
+      "currently": "Full Stack Developer at NetOne",
+      "learningLabel": "Learning",
+      "learning": "Microservices"
     }
   },
   "contactInfo": {
@@ -160,7 +162,7 @@
     },
     "project5": {
       "name": "URL Shortener",
-      "desc": "Microservices-based URL shortener with hexagonal architecture. Uses RabbitMQ to handle messages and event transmission between microservices, and performs asynchronous email sending when users register. Includes logging and Testcontainers for integration testing. Uses k6 for stress testing. In development.",
+      "desc": "Learning project: microservices-based URL shortener with hexagonal architecture. Uses RabbitMQ to handle messages and event transmission between microservices, and performs asynchronous email sending when users register. Includes logging and Testcontainers for integration testing. Uses k6 for stress testing. In development.",
       "releaseYear": "2026"
     },
     "project6": {
